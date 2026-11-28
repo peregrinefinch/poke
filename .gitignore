@@ -2,3 +2,4 @@
 *.beam
 erl_crash.dump
 .DS_Store
+*.ez
