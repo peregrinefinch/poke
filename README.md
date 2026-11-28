@@ -9,6 +9,16 @@ Poke your code to find bugs!
 Assertions, properties, regressions, snapshots, fixtures, state models and
 process tests for Pooka.
 
+## Installation
+
+Add Poke as a development dependency:
+
+```sh
+pooka add poke --dev
+```
+
+## Usage
+
 Put this in `test/main.spec.pooka`:
 
 ```pooka
@@ -20,12 +30,6 @@ test "a small sum" {
   should.equal(1 + 1, 2)
   Ok(Some(42)) |> should.be_ok() |> should.be_some() |> should.equal(42)
 }
-```
-
-Add Poke as a development dependency:
-
-```sh
-pooka add poke --dev
 ```
 
 Run `pooka test`. Review snapshots with `pooka run -m poke review`.
